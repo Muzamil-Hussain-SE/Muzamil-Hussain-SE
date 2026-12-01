@@ -45,13 +45,13 @@ Greetings, fellow traveler! I am **Muzamil Hussain**, a Software Engineer walkin
     <td align="center" width="50%">
       <h4>🔥 Fire Style: Frontend & UI</h4>
       <p>
-        <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend Skills" />
+        <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Frontend Skills" />
       </p>
     </td>
     <td align="center" width="50%">
       <h4>🌊 Water Style: Backend & APIs</h4>
       <p>
-        <img src="https://skillicons.dev/icons?i=nodejs,express,python,java,graphql,rest&theme=dark" alt="Backend Skills" />
+        <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Backend Skills" />
       </p>
     </td>
   </tr>
@@ -59,7 +59,7 @@ Greetings, fellow traveler! I am **Muzamil Hussain**, a Software Engineer walkin
     <td align="center" width="50%">
       <h4>⛰️ Earth Style: Databases & Storage</h4>
       <p>
-        <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,firebase,redis&theme=dark" alt="Database Skills" />
+        <img src="https://skillicons.dev/icons?i=firebase&theme=dark" alt="Database Skills" />
       </p>
     </td>
     <td align="center" width="50%">
