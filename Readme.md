@@ -71,19 +71,7 @@ Greetings, fellow traveler! I am **Muzamil Hussain**, a Software Engineer walkin
   </tr>
 </table>
 
-*(Customize the icons inside `skillicons.dev/icons?i=...` above to match your exact tech stack!)*
 
----
-
-### 📜 S-Rank Missions (Featured Projects)
-
-| Mission Scroll | Description | Jutsu Used | Status |
-| :--- | :--- | :--- | :---: |
-| **[Project Alpha](https://github.com/Muzamil-Hussain-SE)** | *Add a concise one-line description of your flagship project here.* | `React` `Node.js` `MongoDB` | 🟢 Completed |
-| **[Project Beta](https://github.com/Muzamil-Hussain-SE)** | *Describe another high-impact app, tool, or system you engineered.* | `TypeScript` `Next.js` `PostgreSQL` | 🟡 In Progress |
-| **[Project Gamma](https://github.com/Muzamil-Hussain-SE)** | *Highlight an open-source contribution, CLI tool, or algorithm repo.* | `Python` `Docker` `REST API` | 🟢 Completed |
-
----
 
 ### 👁️ Sharingan Analytics (GitHub Stats)
 
